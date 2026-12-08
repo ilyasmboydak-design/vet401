@@ -1,0 +1,634 @@
+{
+  "Vaka 1": {
+    "kod": "EK1_V1",
+    "sikayet": "10 günlük Holştayn buzağıda 2 gündür devam eden su gibi, sarı-beyaz renkte ve kötü kokulu ishal; bugün tamamen yan yatma, ayağa kalkamama, emme refleksi kaybı, ekstremitelerde soğuma, derin enoftalmus (8-10 mm), >10 sn cilt elastikiyeti kaybı ve bradikardi.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Neonatal Buzağı İshali (ETEC / Rotavirus / Coronavirus / Cryptosporidium) — Şiddetli Dehidrasyon (>%12), D-Laktik Metabolik Asidoz ve Hiperkalemik Aritmi",
+      "patofizyoloji": "Pasif transfer yetmezliği (yetersiz kolostrum) zemininde ETEC K99+ enterotoksinleriyle sekretuvar (alkali) veya Rotavirus/Coronavirus/Cryptosporidium ile villus epitel yıkımına bağlı malabsorptif (asidik) ishal gelişir. Vasküler kompartımandan sıvı kaybıyla hipovolemik şok oluşur. Dışkıyla HCO3- kaybı, doku hipoperfüzyonuna bağlı L-laktat üretimi ve sindirilemeyen süt karbonhidratlarının bakteriyel fermantasyonuyla D-laktat birikimi üçlü mekanizmalı ağır metabolik asidoz yaratır. D-laktat beyin fonksiyonlarını baskılayarak D-laktik ensefalopati (koma, emme refleksi kaybı) oluşturur. Asidozda K+ hücre dışına kayar ve renal atılım azalır; plazma K+ > 8.0 mEq/L üzerine çıktığında miyokard ileti sistemi baskılanır ve bradikardi/atriyal durma şekillenir.",
+      "ayirici_tani": "ETEC (ilk 1-4 günde görülür, alkali dışkı, hızlı bakteriyemi), Rotavirus/Coronavirus/Salmonella (1-3 haftalık, malabsorpsiyon; kan/fibrin varsa mukozal tahribat), Cryptosporidium parvum (1-3 haftalık, sarı-yeşil mukuslu inatçı ishal, zoonotik), İshalsiz D-Laktik Asidoz / Floppy Kid Syndrome (ishal olmadan derin halsizlik).",
+      "tedavi_protokolu": "1) İV Bikarbonat ve Sıvı Resüsitasyonu: Canlı Ağırlık (kg) x Baz Açığı (mmol/L) x 0.6 formülü ile bikarbonat açığı hesaplanıp izotonik %1.3 (veya kısa süreli %4.2/%8.4) NaHCO3 verilir; ardından %0.9 NaCl idame infüzyonu yapılır. 2) Glukoz/Hiperkalemi Yönetimi: Hipoglisemi veya hiperkalemi varsa solüsyona Dekstroz eklenir. 3) Süt ve ORS: Emme refleksi yoksa süt en fazla 12 saat kesilip yüksek SID değerli oral elektrolit (ORS) verilir; emme refleksi gelince epitel onarımı için süt az ve sık öğünlerle başlanır. 4) Septisemi/Endotoksemi: Yatar/ateşli/emme refleksi kayıp buzağılarda gram-negatif bakteriyemiye karşı Seftiofur/Amoksisilin ve NSAİİ (Flunixin meglumine).",
+      "kirmizi_hat": "HAYATİ KONTRENDİKASYON: 1) Hipotermik ve komadaki buzağıya zorla sondayla süt vermek (özefageal oluk çalışmadığı için süt rumene kaçar, D-laktat ve abomazal timpani patlar!). 2) Sütü 24-48 saatten uzun süre tamamen kesmek (kaşeksi, hipoglisemi ve mukozal iyileşme durması). 3) Hiperkalemik buzağıya potasyumlu sıvı vermek (kardiyak arrest).",
+      "koruma_biyogüvenlik": "Doğumdan hemen sonra yeterli ve yüksek IgG kalitesinde (Brix refraktometre kontrollü) kolostrum verilmeli; gebe inekler doğuma 4-6 hafta kala E. coli K99+, Rota ve Corona aşılarıyla aşılanmalıdır. Doğum bölmeleri kuru ve temiz tutulmalıdır."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Besleme ve Kolostrum Geçmişi",
+        "keywords": [
+          "besleme",
+          "süt",
+          "mama",
+          "kolostrum",
+          "ağız sütü",
+          "emme",
+          "biberon",
+          "kova",
+          "rasyon"
+        ],
+        "content": "Doğum sonrası ilk 6 saatte yeterli kolostrum alamamış; son 2 gündür emme refleksi azaldığı için bakıcı tarafından zorla kovadan süt içirilmeye çalışılmış."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Barınak ve Hijyen Koşulları",
+        "keywords": [
+          "ahır",
+          "barınak",
+          "bölme",
+          "buzağı kulübesi",
+          "altlık",
+          "hijyen",
+          "ıslak",
+          "soğuk"
+        ],
+        "content": "Nemli ve soğuk altlıklı toplu buzağı bölmesi; diğer 2 buzağıda da hafif ishal mevcut."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Sürü Geçmişi ve Anamnez",
+        "keywords": [
+          "anamnez",
+          "özgeçmiş",
+          "yaş",
+          "günlük",
+          "10 günlük",
+          "holştayn",
+          "aşı",
+          "sürü"
+        ],
+        "content": "10 günlük Holştayn buzağı; annesi gebelikte ishal aşılarıyla aşılanmamış."
+      },
+      "ISTAH_DURUMU": {
+        "name": "İştah, Emme Refleksi ve Dışkı",
+        "keywords": [
+          "iştah",
+          "emme",
+          "refleks",
+          "emme refleksi",
+          "dışkı",
+          "ishal",
+          "sulu",
+          "sarı",
+          "kokulu",
+          "yutkunma"
+        ],
+        "content": "Emme refleksi tamamen kayıp. Dışkı su gibi, sarı-beyaz renkte ve şiddetli ekşi/kötü kokulu."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": [
+          "vital",
+          "ateş",
+          "sıcaklık",
+          "derece",
+          "nabız",
+          "kalp",
+          "bradikardi",
+          "solunum",
+          "mukoza",
+          "dehidrasyon",
+          "enoftalmus",
+          "göz",
+          "deri"
+        ],
+        "content": "Rektal Sıcaklık: 37.2 °C (Hipotermi / Ref: 38.5-39.5 °C) | Kalp Frekansı: 78 atım/dk (Bradikardi - <90/dk) | Solunum: 42 nefes/dk  | Kapiller Dolum Süresi (CRT): >4 sn | Ekstremiteler: Buz gibi soğuk | Enoftalmus: 9 mm (Derin göz çökmesi) | Deri Çadırlaşma Süresi: >8 sn (>%10 Şiddetli Dehidrasyon)."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Fiziksel Muayene ve Nörolojik Durum",
+        "keywords": [
+          "fiziksel",
+          "muayene",
+          "yatış",
+          "koma",
+          "bilinç",
+          "depresyon",
+          "oskültasyon",
+          "karın",
+          "rumen"
+        ],
+        "content": "Lateral yatış, derin depresyon/stupor (D-laktik ensefalopati), palpebral refleks gecikmiş. Karında hafif sıvı çalkantısı; kalp ritmi yavaş ve düzensiz."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC)",
+        "keywords": [
+          "hemogram",
+          "cbc",
+          "pcv",
+          "hematokrit",
+          "hb",
+          "rbc",
+          "wbc",
+          "lökosit",
+          "nötrofil",
+          "band",
+          "çomak",
+          "lenfosit",
+          "plt",
+          "trombosit",
+          "fibrinojen",
+          "kan"
+        ],
+        "content": "RBC: 10.6 x10⁶/µL (Artmış / Ref: 6.0-10.0) | Hb: 15.2 g/dL (Artmış / Ref: 9.0-14.0) | PCV/HCT: %48 (Ağır hemokonsantrasyon / Ref: %28-40) | MCV: 45 fL (Normal / Ref: 35-50) | MCHC: 31.6 g/dL (Normal / Ref: 31-37) | WBC: 15.8 x10³/µL (Hafif lökositoz / Ref: 4.5-13.0) | Parçalı Nötrofil: 9.8 x10³/µL (%62 - Nötrofili / Ref: %25-50) | Çomak (Band) Nötrofil: 0.6 x10³/µL (%4 - Sola kayma / Ref: %0-2) | Lenfosit: 4.9 x10³/µL (%31 - Göreceli lenfopeni / Ref: %45-70) | Monosit: 0.5 x10³/µL (%3 / Ref: %2-7) | PLT (Trombosit): 185 x10³/µL (Sınırda düşük / Ref: 200-900) | Fibrinojen: 540 mg/dL (Artmış / Ref: 100-400 mg/dL - Sekonder enteritis/sepsis yanıtı)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası ve Elektrolit Paneli",
+        "keywords": [
+          "biyokimya",
+          "elektrolit",
+          "sodyum",
+          "na",
+          "potasyum",
+          "k",
+          "klor",
+          "cl",
+          "kalsiyum",
+          "ca",
+          "fosfor",
+          "magnezyum",
+          "glikoz",
+          "şeker",
+          "hipoglisemi",
+          "hiperkalemi",
+          "bun",
+          "kreatinin",
+          "protein",
+          "albümin",
+          "globülin",
+          "ast",
+          "ggt"
+        ],
+        "content": "Sodyum (Na⁺): 122 mEq/L (Belirgin hiponatremi / Ref: 132-152) | Potasyum (K⁺): 8.3 mEq/L (Kritik kardiyotoksik hiperkalemi / Ref: 3.9-5.8) | Klor (Cl⁻): 89 mEq/L (Hipokloremi / Ref: 95-110) | Kalsiyum (Ca²⁺): 8.4 mg/dL (Sınırda / Ref: 8.0-11.4) | İnorganik Fosfor (P): 8.6 mg/dL (Artmış / Ref: 4.0-8.0) | Magnezyum (Mg²⁺): 2.1 mg/dL (Normal / Ref: 1.8-2.8) | Kan Glikozu: 34 mg/dL (Şiddetli hipoglisemi <36 mg/dL / Ref: 45-75) | BUN: 52 mg/dL (Ağır prerenal azotemi / Ref: 10-25) | Kreatinin: 2.8 mg/dL (Azotemi / Ref: 0.5-1.8) | Total Protein: 4.8 g/dL (Düşük - Pasif transfer yetmezliği eğilimi / Ref: 6.7-7.5) | Albümin: 2.9 g/dL | Globülin: 1.9 g/dL (Düşük IgG) | AST: 145 U/L (Hafif artmış / Ref: 78-132) | GGT: 18 U/L (Düşük - Yetersiz kolostrum alımı göstergesi)."
+      },
+      "KAN_GAZI": {
+        "name": "Venöz Kan Gazı ve Asit-Baz Analizi",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "pco2",
+          "po2",
+          "sao2",
+          "asidoz",
+          "laktat",
+          "l-laktat",
+          "d-laktat",
+          "baz açığı",
+          "be",
+          "hco3",
+          "bikarbonat",
+          "tco2",
+          "anyon açığı",
+          "ag"
+        ],
+        "content": "Venöz pH: 7.04 (Ağır asidemi / Ref: 7.31-7.53) | Venöz pCO2: 32 mmHg (Kompansatuvar düşüş / Ref: 35-44) | Venöz pO2: 24 mmHg (Şiddetli doku hipoksisi / Ref: 30-45) | SaO2: %48 (Düşük / Ref: %60-75) | Venöz HCO3⁻: 9.8 mmol/L (Ağır metabolik asidoz / Ref: 17-29) | tCO2: 10.6 mmol/L (Ref: 21-32) | Baz Açığı (BE): -22.0 mmol/L (Ref: -2.0 ila +2.0) | Aniyon Açığı (AG): 31.5 mmol/L (Aşırı yüksek - Organik asit birikimi / Ref: 12-17) | L-Laktat: 4.8 mmol/L (Hipoperfüzyon artışı / Ref: 0.56-2.22) | D-Laktat: 9.4 mmol/L (Aşırı artmış - Bakteriyel fermantasyon / Ref: <1.0)."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "İdrar ve Dışkı Analizi",
+        "keywords": [
+          "idrar",
+          "dışkı",
+          "dışkı ph",
+          "ph",
+          "usg",
+          "dansite",
+          "asit",
+          "alkali",
+          "protein",
+          "glikoz"
+        ],
+        "content": "İdrar Miktarı: Oligürik | İdrar Dansitesi (USG): 1.042 (Yüksek - Prerenal dehidrasyon / Ref: 1.020-1.040) | İdrar pH: 5.5 (Asidüri - Sistemik asidoz kompansasyonu / Ref: 7.0-8.4) | Protein: Eser | Glikoz: Negatif | Keton: Negatif | Dışkı pH: 5.4 (Asidik - Viral/protozoal malabsorptif fermantasyon) | Dışkı Gizli Kan: Negatif."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik Testler ve EKG",
+        "keywords": [
+          "özel test",
+          "elisa",
+          "hızlı test",
+          "ekg",
+          "flotasyon",
+          "cryptosporidium",
+          "rotavirus",
+          "ecoli",
+          "brix",
+          "igg"
+        ],
+        "content": "EKG: P dalgası kaybı (atriyal durma), QRS genişlemesi ve sivri yüksek T dalgaları (hiperkalemik kardiyotoksisite). Hızlı Dışkı Kiti (ELISA): Rotavirus (+) ve Cryptosporidium parvum (+) mikst enfeksiyon; E. coli K99 (-). Modifiye Ziehl-Neelsen Dışkı Boyama: Bol Cryptosporidium ookistleri. Serum IgG: 480 mg/dL (<1000 mg/dL - Pasif transfer yetmezliği)."
+      }
+    }
+  },
+  "Vaka 2 ": {
+    "kod": "EK1_V2",
+    "sikayet": "30 başlık süt sığırı işletmesinde yeni hayvan girişinden 2 gün sonra neredeyse tüm ineklerde yüksek ateş (40.8 °C), ağız şapırdatma, yere kadar uzanan ip gibi köpüklü salya, dil/diş eti/meme/tırnakta patlayan veziküller, topallık ve 2 aylık iki buzağıda lezyonsuz ani ölüm.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Şap Hastalığı (Foot-and-Mouth Disease / FMD — Aphthovirus)",
+      "patofizyoloji": "Aphthovirus (Picornaviridae) aerosol ve temasla hızla bulaşır. Farinkste primer replikasyon sonrası viremi ile ağız, tırnak koroner bandı, interdigital aralık, meme başı ve rumen sütunlarının stratum spinosum epitel hücrelerine yerleşir. Hücrelerde balonlaşma dejenerasyonu ve intersellüler ödem gelişir; yüzeyel epitel ayrılarak vezikül ve büller oluşur (inklüzyon cisimciği yoktur). Veziküller 24-48 saatte yırtılarak ağrılı erozyonlara dönüşür. Genç buzağı/kuzularda ise virüs miyokardiyositleri tahrip ederek akut miyokardit ve Zenker nekrozu ('kaplan postu kalp') oluşturup ani ölüme yol açar.",
+      "ayirici_tani": "Veziküler Stomatitis (klinik olarak Şap'tan ayırt edilemez, ancak atları da enfekte eder; Şap tek tırnaklıları etkilemez), Koriza Gangrenoza / MCF (sporadiktir, bilateral perilimbal korneal opasite ve yüksek mortalite vardır, vezikül olmaz), BVDV-MD (zımba deliği erozyonlar, panlökopeni ve kanlı ishal vardır), Mavi Dil (koyunda yüz ödemi ve mor dil).",
+      "tedavi_protokolu": "İhbarı mecburi hastalıktır! Resmi otoritelere derhal bildirim ve karantina zorunludur. Spesifik antiviral yoktur; endemik bölgelerde sekonder bakteriyel pnömoni/mastitis için antibiyotikler, hafif antiseptik ağız yıkamaları ve yumuşak/ıslatılmış yemler verilir. Dezenfeksiyonda pH >9 veya <6 solüsyonlar (sodyum hipoklorit, sitrik asit) kullanılır.",
+      "kirmizi_hat": "HAYATİ VE YASAL KONTRENDİKASYON: 1) Resmi ihbar yapmadan hayvan satmak veya nakletmek (salgını yayma suçu). 2) Aynı iğne ve sağım başlığını dezenfekte etmeden kullanmak. 3) Sert/kuru kaba yem vererek ağız ülserlerini kanatmak.",
+      "koruma_biyogüvenlik": "Endemik bölgelerde dolaşımdaki serotiplere (A, O, Asia 1 vb.) uygun düzenli aşılama yapılmalı; yeni hayvanlar 2-3 hafta karantinada tutulmalı, giriş-çıkış dezenfeksiyon havuzları kullanılmalıdır."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Rasyon ve Besleme Durumu",
+        "keywords": [
+          "rasyon",
+          "yem",
+          "besleme",
+          "ot",
+          "saman",
+          "süt"
+        ],
+        "content": "İnekler yemliğe yaklaşıyor ancak ağızdaki ağrı nedeniyle kuru otu ve kesif yemi çiğneyemiyor; su içmekte zorlanıyor."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Barınak ve Sürü Geçmişi",
+        "keywords": [
+          "ahır",
+          "barınak",
+          "sürü",
+          "yeni hayvan",
+          "bulaşma",
+          "nakil",
+          "salgın"
+        ],
+        "content": "30 başlık serbest duraklı süt işletmesi; 3 gün önce dışarıdan kontrolsüz 2 yeni düve alınmış."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Epidemiyoloji ve Mortalite",
+        "keywords": [
+          "anamnez",
+          "sürü",
+          "morbidite",
+          "mortalite",
+          "buzağı",
+          "ölüm",
+          "süt verimi",
+          "at"
+        ],
+        "content": "Sürüde morbidite %90'ın üzerinde, ergin ineklerde süt verimi %70 düşmüş. İşletmedeki 2 aylık 2 buzağı aniden ölmüş; çiftlikteki atlarda hiçbir belirti yok."
+      },
+      "ISTAH_DURUMU": {
+        "name": "Ağız, Salivasyon ve Hareket",
+        "keywords": [
+          "iştah",
+          "salya",
+          "salivasyon",
+          "ağız şapırdatma",
+          "topallık",
+          "ayak"
+        ],
+        "content": "Belirgin ağız şapırdatma (lip smacking) ve yere kadar uzanan ip gibi yoğun köpüklü salya. Tırnak ağrısından dolayı hayvanlar ayaklarını sık sık değiştiriyor veya yatıyor."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": [
+          "vital",
+          "ateş",
+          "sıcaklık",
+          "derece",
+          "nabız",
+          "solunum",
+          "mukoza"
+        ],
+        "content": "Rektal Sıcaklık: 40.9 °C (Yüksek ateş / Ref: 38.0-39.2 °C) | Nabız: 96 atım/dk (Taşikardi) | Solunum: 34 nefes/dk | Rumen Kontraksiyonları: 1/2 dk (Azalmış)."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Fiziksel Muayene Bulguları (Lezyonlar)",
+        "keywords": [
+          "fiziksel",
+          "muayene",
+          "vezikül",
+          "bül",
+          "erozyon",
+          "ülser",
+          "dil",
+          "damak",
+          "diş eti",
+          "meme",
+          "tırnak",
+          "interdigital"
+        ],
+        "content": "Dil sırtında, diş eti yastığında ve sert damakta 1-4 cm çapında sıvı dolu veziküller ve patlayıp epiteli soyulmuş hiperemik erozyonlar. İnterdigital boşlukta, koroner bantta ve meme başlarında patlamış veziküller."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC)",
+        "keywords": [
+          "hemogram",
+          "cbc",
+          "rbc",
+          "hb",
+          "pcv",
+          "wbc",
+          "lökosit",
+          "nötrofil",
+          "lenfosit",
+          "monosit",
+          "plt",
+          "trombosit",
+          "fibrinojen"
+        ],
+        "content": "RBC: 6.9 x10⁶/µL (Normal / Ref: 5.0-10.0) | Hb: 11.4 g/dL (Normal / Ref: 8.0-15.0) | PCV: %35 (Hafif dehidrasyon / Ref: %24-46) | WBC: 5.2 x10³/µL (Alt sınırda / Ref: 4.0-12.0; sekonder bakteriyel enfeksiyon yoksa viral dönemde hafif lökopeni/lenfopeni eğilimi) | Parçalı Nötrofil: 2.8 x10³/µL (%54) | Lenfosit: 1.9 x10³/µL (%36 - Hafif lenfopeni) | Monosit: 0.4 x10³/µL (%8 - Toparlanma başlangıcı) | PLT (Trombosit): 380 x10³/µL (Normal / Ref: 100-800) | Fibrinojen: 620 mg/dL (Hafif-orta artmış / Ref: 100-500 mg/dL - Sekonder mukozal yangı)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası ve Enzim Paneli (Ergin İnek & Buzağı)",
+        "keywords": [
+          "biyokimya",
+          "ck",
+          "ast",
+          "alt",
+          "ggt",
+          "ldh",
+          "ctni",
+          "troponin",
+          "bun",
+          "kreatinin",
+          "protein",
+          "albümin",
+          "glikoz",
+          "sodyum",
+          "potasyum",
+          "klor",
+          "kalsiyum"
+        ],
+        "content": "Ergin İnek: AST: 118 U/L (Normal / Ref: 78-132) | GGT: 26 U/L (Normal / Ref: 15-39) | CK: 260 U/L (Normal-üst sınır / Ref: 35-280) | BUN: 28 mg/dL (Hafif yüksek / Ref: 10-25) | Kreatinin: 1.4 mg/dL (Normal / Ref: 0.5-1.8) | Total Protein: 7.4 g/dL | Albümin: 3.3 g/dL | Glikoz: 42 mg/dL (Hafif düşük - anoreksi) | Na⁺: 138 mEq/L | K⁺: 4.1 mEq/L | Cl⁻: 98 mEq/L | Ca²⁺: 8.8 mg/dL. — Ölen 2 Aylık Buzağıda: CK: 2.450 U/L (Aşırı artmış), AST: 410 U/L, LDH: 2.850 U/L, Kardiyak Troponin I (cTnI): 1.8 ng/mL (Aşırı artmış >0.05 ng/mL - Akut viral miyokardit ve Zenker nekrozu)."
+      },
+      "KAN_GAZI": {
+        "name": "Venöz Kan Gazı ve Asit-Baz Paneli",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "pco2",
+          "po2",
+          "hco3",
+          "be",
+          "laktat"
+        ],
+        "content": "Ergin İnekte: Venöz pH: 7.41 (Normal / Ref: 7.31-7.53) | Venöz pCO2: 41 mmHg (Ref: 35-44) | Venöz pO2: 36 mmHg (Ref: 30-45) | Venöz HCO3⁻: 25.2 mmol/L (Ref: 17-29) | BE: +1.1 mmol/L | L-Laktat: 1.6 mmol/L (Normal)."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "Tam İdrar Tahlili",
+        "keywords": [
+          "idrar",
+          "idrar tahlili",
+          "usg",
+          "ph",
+          "protein",
+          "keton"
+        ],
+        "content": "Renk: Koyu sarı | Berraklık: Berrak | İdrar Dansitesi (USG): 1.038 (Üst sınır - Su alımı azalmasına bağlı konsantrasyon / Ref: 1.020-1.040) | İdrar pH: 7.6 (Ref: 7.0-8.4) | Protein: Eser | Keton: + (Açlık ketonürisi) | Glikoz: Negatif | Kan/Hemoglobin: Negatif | Sediment: Temiz."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik Testler ve Nekropsi",
+        "keywords": [
+          "özel test",
+          "pcr",
+          "rt-pcr",
+          "elisa",
+          "nsp",
+          "nekropsi",
+          "otopsi",
+          "kaplan postu",
+          "zenker",
+          "histopatoloji"
+        ],
+        "content": "Vezikül Sıvısı/Epitelinden RT-PCR: Aphthovirus Serotip O Pozitif. Virüs İzolasyonu: Pozitif. NSP (Non-Structural Protein) Antikor ELISA: Doğal enfeksiyon pozitif (aşıdan ayırt edildi). Ölen Buzağı Otopsisi & Histopatolojisi: Miyokardda gri-sarı çizgilenmeler ('Kaplan Postu Kalp' / Zenker nekrozu); epitelde balonlaşma dejenerasyonu, inklüzyon cisimciği YOK."
+      }
+    }
+  },
+  "Vaka 3": {
+    "kod": "EK1_V3",
+    "sikayet": "Koyunlarla ortak merayı kullanan 20 başlık sürüden sadece 2 yaşındaki bir düvede 4 gündür 41.2 °C ateş, fotofobi, limbustan merkeze yürüyen beyaz korneal opasite, yanmış gibi kabuklu burun ucu, kötü kokulu mukopürülan burun akıntısı, yumruk gibi büyümüş lenf yumruları ve kanlı ishal.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Koriza Gangrenoza Bovum (Malignant Catarrhal Fever / MCF — Ovine Gammaherpesvirus 2 / OHV-2)",
+      "patofizyoloji": "Asemptomatik koyunların (özellikle genç kuzu ve tokluların) burun akıntısıyla saçtığı OHV-2 virüsü sığıra bulaşır (dead-end host; sığırdan sığıra bulaşmaz). Virüs CD8+ sitotoksik T-lenfositleri enfekte ederek kontrolsüz lenfoproliferasyona yol açar. Disregüle lenfositler tüm vücut arteriyol ve venüllerine saldırarak yaygın lenfositik ve nekrotizan panvaskülit (tunica media fibrinoid nekrozu) oluşturur. Kornea iç endoteli hasar görünce aköz hümör stromaya sızar ve limbustan merkeze doğru sentripetal korneal opasite gelişir (yüzeyel ülser yoktur). Sindirim, solunum, mesane ve beyin damarlarındaki vaskülit; mukozal erozyonlar, hematüri, hemorajik enterit ve nonsüppuratif meningoensefalite neden olur.",
+      "ayirici_tani": "IBK / Pinkeye (merkezi korneal ülser vardır ve flöresein pozitif boyanır; ateş/ishal/lenfadenopati yapmaz), BVDV-MD (Peyer plağı nekrozu ve ağır panlökopeni vardır; perilimbal korneal opasite tipik değildir, BVDV ELISA ile ayrılır), Şap (veziküller vardır, sürüde hızla yayılır), Sığır Vebası (yüksek bulaşıcı sürü salgınıdır, korneal opasite yapmaz).",
+      "tedavi_protokolu": "Spesifik tedavisi yoktur; şiddetli olgularda mortalite %90-100'dür. Değerli hayvanlarda sıvı sağaltımı, sekonder enfeksiyonlar için geniş spektrumlu antibiyotikler ve mukozal koruyucular (bizmut subsalisilat) destek olarak uygulanabilir.",
+      "kirmizi_hat": "HAYATİ KONTRENDİKASYON: 1) Sığırlar ile koyunları (özellikle 6-9 aylık genç koyunları ve kuzulama dönemindeki koyunları) aynı barınakta veya yakın mesafede tutmak. 2) Aşırı NSAİİ kullanımıyla mevcut gastrointestinal erozyonların kanamasını artırmak.",
+      "koruma_biyogüvenlik": "Aşısı yoktur. Tek etkili koruma yöntemi rezervuar koyun/keçi sürülerinin sığır işletmelerinden fiziksel olarak tamamen ayrılmasıdır."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Rasyon ve Mera Bilgisi",
+        "keywords": [
+          "rasyon",
+          "yem",
+          "mera",
+          "koyun",
+          "kuzu",
+          "ortak"
+        ],
+        "content": "Sığırlar aynı avluyu ve merayı 100 başlık bir koyun sürüsüyle (içlerinde 6-8 aylık toklular ve yeni kuzulamış koyunlar var) paylaşıyor."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Barınak ve Yayılım Durumu",
+        "keywords": [
+          "ahır",
+          "barınak",
+          "sporadik",
+          "tek",
+          "bulaşıcılık",
+          "sürü"
+        ],
+        "content": "20 başlık sığır sürüsünde yalnızca tek bir hayvanda hastalık mevcut (sporadik seyir); diğer sığırlara bulaşma gözlenmemiş."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Sürü Geçmişi ve Anamnez",
+        "keywords": [
+          "anamnez",
+          "özgeçmiş",
+          "yaş",
+          "düve",
+          "süresi",
+          "ateş"
+        ],
+        "content": "2 yaşında düve; 4 gün önce yüksek ateşle başlamış, giderek ağırlaşmış."
+      },
+      "ISTAH_DURUMU": {
+        "name": "İştah, Solunum ve Dışkı",
+        "keywords": [
+          "iştah",
+          "solunum",
+          "hırıltı",
+          "burun",
+          "akıntı",
+          "dışkı",
+          "ishal",
+          "kanlı"
+        ],
+        "content": "Tam anoreksi. Burun deliklerini tıkayan kokuşmuş mukopürülan akıntı ve inspiratuvar dispne (horlama). Son 2 günde koyu kanlı ishal gelişmiş."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": [
+          "vital",
+          "ateş",
+          "sıcaklık",
+          "derece",
+          "nabız",
+          "solunum",
+          "lenf",
+          "lenf yumrusu"
+        ],
+        "content": "Rektal Sıcaklık: 41.4 °C (Çok yüksek ateş / Ref: 38.0-39.2 °C) | Nabız: 102 atım/dk | Solunum: 40 nefes/dk | Yüzeysel Lenf Yumruları (Preskapular, submandibuler): Yumruk büyüklüğünde şişkin."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Fiziksel ve Oftalmolojik Muayene",
+        "keywords": [
+          "göz",
+          "kornea",
+          "opasite",
+          "beyaz",
+          "periferik",
+          "limbus",
+          "fotofobi",
+          "merme",
+          "ağız",
+          "ülser",
+          "flöresein"
+        ],
+        "content": "Bilateral fotofobi, lakrimasyon ve kornea-sklera sınırından (limbus) merkeze doğru ilerleyen süt beyazı sentripetal korneal opasite (Flöresein boya testi NEGATİF - yüzeyel ülser yok). Merme kabuklu ve çatlamış; sert damak ve diş etinde nekrotik erozyonlar. Hafif baş titremesi ve ataksi."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC)",
+        "keywords": [
+          "hemogram",
+          "cbc",
+          "rbc",
+          "hb",
+          "pcv",
+          "wbc",
+          "lökosit",
+          "lenfosit",
+          "nötrofil",
+          "lökopeni",
+          "plt",
+          "fibrinojen"
+        ],
+        "content": "RBC: 7.4 x10⁶/µL (Normal) | Hb: 12.1 g/dL | PCV: %38 (Hafif hemokonsantrasyon / Ref: %24-46) | WBC: 3.6 x10³/µL (Lökopeni / Ref: 4.0-12.0 - Erken dönem viral baskılanma; not: doğal olgularda değişken olabilir) | Lenfosit: 1.2 x10³/µL (%33 - Lenfopeni / Ref: %45-75) | Parçalı Nötrofil: 1.9 x10³/µL (%53) | Çomak (Band): 0.2 x10³/µL (%5) | Monosit: 0.3 x10³/µL (%9) | PLT: 240 x10³/µL (Normal / Ref: 100-800) | Fibrinojen: 720 mg/dL (Artmış / Ref: 100-500 mg/dL - Yaygın vaskülit ve mukozal nekroz yanıtı)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası ve Elektrolit Paneli",
+        "keywords": [
+          "biyokimya",
+          "protein",
+          "albümin",
+          "globülin",
+          "bun",
+          "kreatinin",
+          "ast",
+          "ggt",
+          "ck",
+          "sodyum",
+          "potasyum",
+          "klor",
+          "glikoz"
+        ],
+        "content": "BUN: 36 mg/dL (Artmış / Ref: 10-25) | Kreatinin: 1.9 mg/dL (Sınırda-yüksek / Ref: 0.5-1.8 - Dehidrasyon ve vaskülitik renal tutulum) | Total Protein: 6.1 g/dL (Hafif düşük / Ref: 6.7-7.5) | Albümin: 2.5 g/dL (Düşük - Enterik ve vasküler kaçak / Ref: 3.0-3.6) | Globülin: 3.6 g/dL | AST: 148 U/L (Hafif artmış / Ref: 78-132) | GGT: 32 U/L (Normal) | CK: 340 U/L (Hafif artmış / Ref: 35-280) | Glikoz: 68 mg/dL (Normal) | Na⁺: 131 mEq/L (Hafif hiponatremi / Ref: 132-152) | K⁺: 3.7 mEq/L (Hafif hipokalemi / Ref: 3.9-5.8) | Cl⁻: 92 mEq/L (Hafif hipokloremi / Ref: 95-110)."
+      },
+      "KAN_GAZI": {
+        "name": "Venöz Kan Gazı ve Asit-Baz Paneli",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "pco2",
+          "po2",
+          "hco3",
+          "be",
+          "laktat"
+        ],
+        "content": "Venöz pH: 7.29 (Hafif asidemi / Ref: 7.31-7.53) | Venöz pCO2: 36 mmHg (Ref: 35-44) | Venöz pO2: 32 mmHg (Ref: 30-45) | Venöz HCO3⁻: 16.5 mmol/L (Metabolik asidoz / Ref: 17-29) | BE: -7.8 mmol/L | L-Laktat: 2.9 mmol/L (Hafif yüksek / Ref: 0.56-2.22)."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "Tam İdrar Tahlili",
+        "keywords": [
+          "idrar",
+          "hematüri",
+          "kan",
+          "sistit",
+          "protein",
+          "usg",
+          "ph"
+        ],
+        "content": "Renk: Kırmızı-bulanık | İdrar Dansitesi (USG): 1.032 | İdrar pH: 7.8 | Protein: ++ (Vaskülitik renal/mesane sızıntısı) | Kan/Hemoglobin: +++ | Mikroskopik Sediment: Bol taze eritrosit ve lökosit (vaskülit kaynaklı hemorajik sistit)."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik Testler (PCR, BOS, Eklem Sıvısı & Histopatoloji)",
+        "keywords": [
+          "özel test",
+          "pcr",
+          "ohv-2",
+          "bos",
+          "pleositoz",
+          "vaskülit",
+          "histopatoloji",
+          "eklem"
+        ],
+        "content": "BOS Analizi: Bulanık görünümlü, protein artışı ve belirgin mononükleer pleositoz (nonsüppuratif meningoensefalit). Eklem Sıvısı (eğer eklem şişliği varsa): Bulanık, artmış protein ve mononükleer hücreler. Histopatoloji (karotid/böbrek/beyin): Damar duvarlarında (tunica media ve intima) patognomonik lenfositik ve fibrinoid nekrotizan panvaskülit."
+      }
+    }
+  },
+  "Vaka 4 — Keçi ve Koyun Sürüsünde Yüksek Ateş, Pürülan Okülonazal Akıntı, Erozif Stomatit, Kanlı İshal ve Bronkopnömoni (EK1_V4)": {
+    "kod": "EK1_V4",
+    "sikayet": "120 başlık keçi ve koyun sürüsüne 1 hafta önce yeni hayvan katılımının ardından özellikle keçilerde %100'e yakın morbiditeyle başlayan yüksek ateş, derin depresyon, anoreksi, kupkuru burun, pürülan göz-burun akıntısı, dudak/diş eti/damakta erozif-ülseratif stomatit, şiddetli kanlı ishal ve öksürük/dispne.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Koyun Keçi Vebası (Peste des Petits Ruminants / PPR — Morbillivirus)",
+      "patofizyoloji": "Paramyxoviridae familyasından Morbillivirus cinsine ait PPR virüsü ('goat plague', 'kata', 'pseudorinderpest') solunum damlacıkları, doğrudan temas, dışkı ve kontamine fomitlerle (insanlar dahil) yayılır [1, 2]. İnkübasyon süresi 3-10 gündür [3]. Solunum mukozasından giren virüs bölgesel lenf nodlarında ve dalakta çoğalarak viremi yapar; lenfoid dokuları (lenf yumruları, Peyer plakları, tonsillalar, dalak) tahrip ederek akut erken evrede lökopeniye ve immünsüpresyona yol açar [4, 5]. Sindirim epiteli tutulumu sonucu ağız, burun ve göz mukozalarındaki nekrotik odakların dökülmesiyle keskin kenarlı oral erozyonlar, dudaklarda ödem/ülser/kabuklanma ve pürülan okülonazal akıntı gelişir [3, 6]. İntestinal epitel kaybıyla şiddetli/kanlı ishal, ağır dehidrasyon ve metabolik asidoz oluşur; alt solunum yolu tutulumuyla gelişen interstisyel pnömoniye ikincil bakteriyel bronkopnömoni eşlik ederek %50-100 mortaliteye neden olur [3, 7]. Sığır ve domuzlarda klinik belirtisiz (inapparent) enfeksiyon görülür [7].",
+      "ayirici_tani": "Mavi Dil / Bluetongue (baş-yüzde subkutan ödem, mor siyanotik dil ve tırnak koronitisi ön plandadır; PPR'da şiddetli ishal ve bronkopnömoni baskındır), Nairobi Koyun Hastalığı (küçük ruminantlarda benzer ateş ve kanlı gastroenterit yapar, laboratuvar testleriyle ayrılır), Bulaşıcı Ektima / Orf (dudak ve burun etrafında kalın proliferatif kabuklar yapar; sistemik ishal, pnömoni ve yüksek mortalite oluşturmaz), Koyun-Keçi Çiçeği (deride papül, püstül ve nodüler lezyonlar ön plandadır).",
+      "tedavi_protokolu": "İhbarı mecburi hastalıktır; resmi veteriner otoritelerine bildirim ve karantina zorunludur. Mortalite oranı (%50-100) yüksek olduğundan prognoz kötüdür ve spesifik antiviral sağaltım yoktur [1, 7]. Değerli veya erken dönemdeki bireysel hayvanlarda iyi hemşirelik bakımı, dehidrasyonu ve asidozu düzeltmeye yönelik sıvı sağaltımı ile sekonder bakteriyel bronkopnömoniyi kontrol altına almak için antimikrobiyaller uygulanabilir [1]. Kontrol ve korunmada canlı attenüe (termostabil dahil) PPR aşıları temel araçtır [8].",
+      "kirmizi_hat": "BİYOGÜVENLİK VE YASAL KURALLAR: 1) Hasta hayvanları veya temaslıları hareket ettirmek (tüm salgı ve dışkılar bulaşıcıdır; fomitlerle hızla yayılır) [1]. 2) İyileşen hayvanların birkaç aya kadar geçici taşıyıcı olabileceğini göz ardı ederek karantina süresi dolmadan sürüye hayvan katmak [1]. 3) Virüs izolasyonu ve antijen tespiti için alınan dokuları buz üzerinde dondurmadan göndermek veya ishal başladıktan sonraki geç dönemde yalnızca kan örneğiyle yetinip yaşayan keçide 3. günden sonra en güvenilir materyal olan lenf yumrusu biyopsisini almamak [4].",
+      "koruma_biyogüvenlik": "Sürüye yeni katılan hayvanlar karantinaya alınmalı, kontamine ekipman ve yüzeyler dezenfekte edilmeli, insan kaynaklı fomit bulaşı önlenmeli, yaban ruminantlarla temas kesilmeli ve riskli bölgelerde düzenli canlı attenüe PPR aşılama programı uygulanmalıdır [1, 8]."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Besleme ve Sürü Katılım Durumu",
+        "keywords": ["rasyon", "yem", "iştah", "yeni hayvan", "sürü", "katılım"],
+        "content": "120 başlık keçi-koyun sürüsüne 1 hafta önce dışarıdan yeni hayvanlar katılmış; hastalanan hayvanlar yem ve suyu tamamen reddediyor."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Sürü Epidemiyolojisi ve Bulaşma",
+        "keywords": ["ahır", "ağıl", "sürü", "salgın", "morbidite", "mortalite", "keçi", "koyun", "sığır"],
+        "content": "Kuluçka süresi 3-10 gün. Sürüde morbidite %100'e, mortalite özellikle keçilerde %50-100'e yaklaşıyor; aynı işletmedeki sığırlarda klinik belirti yok (inapparent enfeksiyon)."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Anamnez ve Klinik Seyir",
+        "keywords": ["anamnez", "özgeçmiş", "ateş", "başlangıç", "seyir"],
+        "content": "Ani başlayan yüksek ateş, derin depresyon ve tam anoreksi; birkaç gün içinde ağız yaraları, pürülan akıntı, ardından şiddetli ishal ve solunum güçlüğü gelişimi."
+      },
+      "ISTAH_DURUMU": {
+        "name": "Salivasyon, İshal ve Solunum",
+        "keywords": ["iştah", "salya", "hipersalivasyon", "dışkı", "ishal", "kanlı", "öksürük", "dispne", "nefes"],
+        "content": "Hipersalivasyon, şiddetli sulu ve zaman zaman kanlı ishal; öksürük ve nefes darlığı (interstisyel pnömoni ve sekonder bronkopnömoni bulguları)."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": ["vital", "ateş", "sıcaklık", "nabız", "solunum", "burun", "mukoza"],
+        "content": "Ani yüksek ateş | Burun: Kupkuru | Mukozalar: Konjesyonlu | İleri evrede ağır dehidrasyona bağlı taşikardi, hızlı/güç solunum (dispne) ve ekstremitelerde soğuma."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Fiziksel Muayene Bulguları",
+        "keywords": ["ağız", "diş eti", "damak", "dudak", "erozyon", "ülser", "kabuk", "göz", "burun", "pürülan", "akciğer", "oskültasyon"],
+        "content": "Göz ve burundan önce sulu, sonra yoğun pürülan okülonazal akıntı. Dudaklarda, göz kapaklarında ve burun deliklerinde ödem, ülserasyon ve kabuklanma. Oral, nazal ve oküler mukozalarda nekrotik odakların dökülmesiyle oluşan erozif stomatit. Akciğer oskültasyonunda bronkopnömoni ile uyumlu sert sesler/raller."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC) ve Tür Referansları",
+        "keywords": ["hemogram", "cbc", "rbc", "hb", "pcv", "wbc", "lökopeni", "lökosit", "keçi", "koyun"],
+        "content": "Akut erken evrede belirgin lökopeni; şiddetli ishal ve dehidrasyon döneminde PCV artışı (hemokonsantrasyon) | Keçi Referansları -> PCV: %22-38, RBC: 8-18 x10⁶/µL, Hb: 8-12 g/dL, MCV: 16-25 fL, MCHC: 30-36 g/dL | Koyun Referansları -> PCV: %27-45, RBC: 9-15 x10⁶/µL, Hb: 9-15 g/dL, MCV: 28-40 fL, MCHC: 31-34 g/dL."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası ve Elektrolit Değerlendirmesi",
+        "keywords": ["biyokimya", "protein", "elektrolit", "albümin", "bun", "kreatinin", "glikoz"],
+        "content": "Şiddetli ishal, anoreksi ve dehidrasyona bağlı prerenal azotemi (BUN ve Kreatinin artışı), enterik kayıp kaynaklı hipoproteinemi/hipoalbüminemi ve elektrolit dengesizliği."
+      },
+      "KAN_GAZI": {
+        "name": "Venöz Kan Gazı ve Asit-Baz Değerlendirmesi",
+        "keywords": ["kan gazı", "ph", "asidoz", "hco3", "hipoksemi"],
+        "content": "Şiddetli ishal ve eşlik eden bronkopnömoni zemininde metabolik asidoz (pH < 7.31, HCO3⁻ düşüşü) ve hipoksemi/hiperkapni gelişimi."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "İdrar Tahlili",
+        "keywords": ["idrar", "usg", "ph"],
+        "content": "Ağır dehidrasyona bağlı oligürik ve yüksek dansiteli (konsantre) idrar."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Saha Testi, Biyopsi ve İleri Laboratuvar Doğrulaması",
+        "keywords": ["özel test", "strip", "pcr", "elisa", "biyopsi", "lenf", "lenf yumrusu", "virüs izolasyonu", "fat", "agid", "nekropsi"],
+        "content": "Saha Hızlı Strip Testi: Kromatografik hızlı antijen testi Pozitif. En Güvenilir Canlı Örnekleme: İlk günlerde (ishal öncesi) heparinli tam kan ve gözyaşı/oküler akıntı; yaşayan keçide 3. günden sonra lenf yumrusu biyopsisi. Doğrulama: RT-PCR, ELISA, Virüs İzolasyonu, FAT, Virüs Nötralizasyonu, AGID, CIE, Histopatoloji/İmmünohistokimya (dokular buz üzerinde dondurularak gönderilir)."
+      }
+    }
+  }
+}
