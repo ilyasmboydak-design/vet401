@@ -1,0 +1,512 @@
+{
+  "Vaka 5": {
+    "kod": "EK2_V1",
+    "sikayet": "Yaz sonu Akdeniz kuşağındaki 647 başlık Holştayn süt işletmesinde, 90-120 gün laktasyondaki 4 yaşındaki inekte aniden 41.2 °C ateş, titreme, kambur duruş, başın aşağı düşmesi, ip gibi seröz burun akıntısı ve salya, eklem ağrısı/topallık, ruminal atoni/timpani, süt veriminde ani çöküş ve ertesi gün yatar pozisyonda ayağa kalkamama.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Üçgün Hastalığı (Bovine Ephemeral Fever / BEF — Ephemerovirus / Rhabdoviridae)",
+      "patofizyoloji": "Sivrisinekler ve Culicoides türü sokucu sineklerle bulaşan, bulaşıcı olmayan (hayvandan hayvana temasla geçmeyen) bir Rhabdoviridae (Ephemerovirus) enfeksiyonudur. İnkübasyon 2-4 gündür (maks. 10-11 gün). Akut viremi ile pro-inflamatuvar sitokinler (IL-1β, IL-2, IL-6, TNF-α, IFN-γ) ve TLR2 ekspresyonu hızla yükselerek 40.2-41.6 °C bifazik/polifazik ateşi tetikler. Plevra, perikard, periton ve eklemlerde poliserozit ve serofibrinöz polisinovit/poliartrit; iskelet kaslarında fokal nekroz ve oksidatif stres (MDA artışı, GSH/Se/Vit E düşüşü) gelişir. Tepe ateş gününde plazma fibrinojeni yükselip en az 7 gün yüksek kalır; lökositoz, sola kaymalı nötrofili ve lenfopeni izlenir. Ateşten 1 gün sonra azalmış yem alımı, ruminal staz, hipomagnezemi (PTH salınımını/duyarlılığını bozar) ve fonksiyonel asit-baz değişimleri nedeniyle hipokalsemi (Ca: 6.83 mg/dL), hipofosfatemi (P: 2.83 mg/dL - hücresel ATP tüketimi) ve hipokalemi gelişir; bu tablo kas sertliği ve yatar inek (recumbency) krizine yol açar.",
+      "ayirici_tani": "Doğum Felci / Hipokalsemi (ateş yoktur, doğumla ilişkilidir ve kalsiyuma dakikalar içinde yanıt verir), Şap Hastalığı (ağız, meme ve tırnakta veziküller vardır ve temasla tüm sürüye bulaşır), Mavi Dil (koyunda şiddetlidir, sığırda nadiren klinik yapar), Botulismus (ateşsiz progresif gevşek felç vardır), Kene Humması / Babesiosis-Anaplasmosis (hemoliz, anemi ve ikter vardır).",
+      "tedavi_protokolu": "1) Tam Dinlenme: En etkili tedavidir; iyileşen hayvanlar stres altında bırakılmamalı veya erken çalıştırılmamalıdır (nüks riski!). 2) Erken NSAİİ Sağaltımı: İnflamasyonu ve ağrıyı hızla kırmak için Karprofen (1.4 mg/kg SC tek doz) veya Ketoprofen (3 mg/kg IM q24h, 2-3 gün). 3) Hipokalsemi / Yatar İnek Yönetimi: Ruminal staz, parezi ve refleks kaybı varsa doğum felci gibi İV Kalsiyum Boroglukonat uygulanır. 4) Destek: Gerekirse izotonik sıvı sağaltımı, ikincil enfeksiyonlara karşı antibiyotik ve gölge/su/yumuşak altlık bakımı. (İnsana bulaşmaz; zoonoz değildir).",
+      "kirmizi_hat": "HAYATİ KONTRENDİKASYON: 1) YUTKUNMA REFLEKSİ OLMAYAN VEYA YATAR DURUMDAKİ HAYVANA ORAL İLAÇ/SIVI VERMEK KESİNLİKLE YASAKTIR (aspirasyon pnömonisi ve ölüm!). 2) İyileşmekte olan hayvanı erken yürütmek veya strese sokmak (nüksü tetikler).",
+      "koruma_biyogüvenlik": "Endemik bölgelerde laktasyondaki inekler ve boğalar modifiye canlı veya inaktif BEF aşılarıyla aşılanmalıdır (Avustralya tipi 2 parçalı modifiye canlı aşı 6 aydan büyüklere 2 hafta-6 ay arayla 2 doz ve sezon öncesi yıllık rapel; inaktif aşılar ise uzun süreli koruma için en az 3 doz gerektirir). Hasta hayvanlar sineksiz/gölgelik bölmeye alınmalıdır."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Rasyon ve İştah Durumu",
+        "keywords": [
+          "rasyon",
+          "yem",
+          "besleme",
+          "iştah",
+          "geviş",
+          "ruminasyon",
+          "timpani",
+          "şişme"
+        ],
+        "content": "TMR ile beslenen 2.-3. laktasyonda, 90-120 gün sağmal Holştayn inek. İlk günden itibaren tam anoreksi, geviş getirmenin durması, ruminal atoni ve serbest gaz timpanisi gelişmiş."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Bölge, Mevsim ve Vektör Durumu",
+        "keywords": [
+          "ahır",
+          "barınak",
+          "mevsim",
+          "yaz",
+          "sinek",
+          "culicoides",
+          "sivrisinek",
+          "bulaşma",
+          "akdeniz"
+        ],
+        "content": "Yaz sonu sıcak ve nemli dönem; işletmede yoğun sivrisinek ve Culicoides (tatarcık) popülasyonu mevcut. Sürüdeki benzer tablo doğrudan temasla değil, vektörlerle eş zamanlı yayılmış."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Sürü Geçmişi ve Epidemiyoloji",
+        "keywords": [
+          "anamnez",
+          "özgeçmiş",
+          "sürü",
+          "süt verimi",
+          "aşı",
+          "düşük",
+          "abort",
+          "mortalite"
+        ],
+        "content": "647 başlık sürüde yüksek morbidite (293 vaka) ancak düşük mortalite (%1-2). Süt verimi aniden dibe vurmuş; nadir vakalarda (%4.1) deri altı amfizemi ve geç gebelikte abort görülmüş."
+      },
+      "ISTAH_DURUMU": {
+        "name": "Klinik Seyir ve Lokomosyon",
+        "keywords": [
+          "iştah",
+          "topallık",
+          "sertlik",
+          "eklem",
+          "yatar",
+          "recumbency",
+          "titreme",
+          "salya",
+          "burun"
+        ],
+        "content": "İlk gün kas titremesi (%50), kambur duruş, başın aşağı sarkması, eklem ağrısı/şişliği, kayan topallık, ip gibi seröz burun akıntısı ve salya. İkinci gün yatar pozisyona  düşmüş; yutkunma refleksi zayıflamış."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": [
+          "vital",
+          "ateş",
+          "sıcaklık",
+          "derece",
+          "nabız",
+          "solunum",
+          "rumen",
+          "amfizem"
+        ],
+        "content": "Rektal Sıcaklık: 41.2 °C (12-24 saat süren ani yüksek ateş / Ref: 40.2-41.6 °C) | Nabız: 94 atım/dk (Taşikardi) | Solunum: 44 nefes/dk (Güç/hızlı solunum) | Rumen: Tam atoni ve hafif serbest gaz timpanisi | Palpasyon: Nadir olgularda sırt/omuzda deri altı amfizemi (krepitasyon)."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Fiziksel Muayene ve Eklem Bulguları",
+        "keywords": [
+          "fiziksel",
+          "muayene",
+          "eklem",
+          "kas",
+          "oskültasyon",
+          "refleks",
+          "yutkunma"
+        ],
+        "content": "Büyük eklemlerde ağrı ve hafif efüzyon, kaslarda sertlik ve ağrı. Oskültasyonda akciğer sesleri sertleşmiş, rumen sesleri yok. Yutkunma refleksi azalmış."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC) ve Fibrinojen",
+        "keywords": [
+          "hemogram",
+          "cbc",
+          "rbc",
+          "hb",
+          "pcv",
+          "wbc",
+          "lökosit",
+          "nötrofil",
+          "lenfosit",
+          "plt",
+          "trombosit",
+          "fibrinojen"
+        ],
+        "content": "RBC: 6.51 x10⁶/µL (Normal / Ref: 5.0-10.0) | Hb: 10.4 g/dL (Normal) | PCV: %31.3 (Normal) | MCV: 48.4 fL | MCHC: %33.3 | WBC: 8.98 x10³/µL (Kontrole göre belirgin lökositoz; kontrol: 6.31) | Nötrofil: 3.77 x10³/µL (Belirgin nötrofili + olgunlaşmamış band formlarla sola kayma; kontrol: 1.81) | Lenfosit: 2.10 x10³/µL (Belirgin lenfopeni; kontrol: 3.99) | Monosit: 0.69 x10³/µL (Normal) | PLT: 58.7 x10³/µL (Düşük / kontrol: 126.0) | Plazma Fibrinojeni: 780 mg/dL (Tepe ateş gününde yükselir ve >=7 gün yüksek kalır / Ref: 100-500)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası, Mineral, Endokrin & Oksidatif Stres",
+        "keywords": [
+          "biyokimya",
+          "kalsiyum",
+          "ca",
+          "fosfor",
+          "p",
+          "magnezyum",
+          "mg",
+          "sodyum",
+          "na",
+          "potasyum",
+          "k",
+          "ck",
+          "ast",
+          "alt",
+          "alp",
+          "glikoz",
+          "demir",
+          "çinko",
+          "kortizol",
+          "mda",
+          "gsh",
+          "selenyum"
+        ],
+        "content": "Total Kalsiyum (Ca²⁺): 6.83 mg/dL (Belirgin hipokalsemi / kontrol: 8.72) | İnorganik Fosfor (P): 2.83 mg/dL (Hipofosfatemi / kontrol: 4.61) | Magnezyum (Mg²⁺): 2.34 mg/dL (Hafif düşük / kontrol: 2.49) | Sodyum (Na⁺): 150.6 mEq/L (Hipernatremi / kontrol: 125.4) | Potasyum (K⁺): 4.27 mmol/L (Düşük / kontrol: 6.13) | Klor (Cl⁻): 108.6 mmol/L (Normal) | Demir (Fe): 61.6 µg/dL (Hipoferremi / kontrol: 131.7) | Çinko (Zn): 48.2 µg/dL (Hipozinkemi / kontrol: 95.7) | Glikoz: 57.5 mg/dL (Hipoglisemi / kontrol: 83.9) | CK: 312.2 U/L (Artmış - iskelet kası hasarı / kontrol: 125.6) | AST: 75.1 U/L (Artmış / kontrol: 53.1) | ALT: 54.1 U/L | ALP: 185.7 U/L | Total Bilirubin: 0.86 mg/dL | BUN: 14.0 mg/dL | Kreatinin: 1.36 mg/dL | Total Protein: 8.08 g/dL | Albümin: 3.24 g/dL | Globülin: 5.19 g/dL | Endokrin & Oksidatif: Kortizol: 20.05 ng/mL (Artmış), İnsülin & PTH artmış, MDA artmış, GSH, Selenyum (0.07 mmol/L) ve Vitamin E (14.86 µmol/L) düşmüş."
+      },
+      "KAN_GAZI": {
+        "name": "Kan Gazı ve Asit-Baz Durumu",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "asit",
+          "alkaloz",
+          "hco3"
+        ],
+        "content": "Akut dönemde fonksiyonel asit-baz değişimleri plazma proteinlerinin Ca²⁺ bağlamasını artırarak biyolojik aktif iyonize kalsiyum düşüşünü derinleştirebilir."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "İdrar Tahlili",
+        "keywords": [
+          "idrar",
+          "usg",
+          "ph"
+        ],
+        "content": "Su alımının azalmasına ve akut ateşli döneme bağlı hafif konsantre idrar (hemoglobinüri veya hematüri yok)."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik Testler (RT-PCR, Seroloji & Otopsi)",
+        "keywords": [
+          "özel test",
+          "pcr",
+          "rt-pcr",
+          "elisa",
+          "nötralizasyon",
+          "otopsi",
+          "nekropsi",
+          "edta",
+          "poliserozit"
+        ],
+        "content": "Örnekleme Notu: Antikoagülanlı tam kan (EDTA DIŞI antikoagülan tercih edilir) + 2 hava kurutmalı kan frotisi + 10 mL serum. Sitokin Gen Ekspresyonu: IL-2, IL-6 ve TLR2 belirgin artmış. Virüs Nötralizasyonu / ELISA: Çift serumda titre artışı (antikorlar 3-5. günde yükselir). Otopsi (nadir ölümde): Plevra, perikard ve peritonda poliserozit; serofibrinöz polisinovit/poliartrit; lenf nodu ve akciğer ödemi; iskelet kasında fokal nekroz."
+      }
+    }
+  },
+  "Vaka 6": {
+    "kod": "EK2_V2",
+    "sikayet": "45 başlık süt sığırı işletmesinde gebeliğin 5. ayından sonra (7-8. aylarda) peş peşe 4 inekte abort dalgası, retensiyo sekundinarum (>%50), sarı-kahverengi eksudatlı vajinal akıntı, boğada tek taraflı testis şişliği ve çiftlikteki atta cidago fistülü (fistulous withers).",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Sığır Brusellozisi (Brucella abortus — Bang Hastalığı)",
+      "patofizyoloji": "Fakültatif hücre içi Gram-negatif kokobasil olan B. abortus, aborte fötal membranlar, fötus veya abort sonrası vajinal akıntılarla kontamine materyalin solunması (inhalasyon) veya ağızdan alınmasıyla (ingestion) bulaşır. Bölgesel lenf nodlarında ilk çoğalma sonrası bakteriyemiyle supramammary lenf nodları, meme bezi ve gebe uterusa (2. trimesterde) yerleşir. Koryoallantoik trofoblastların granüllü endoplazmik retikulumuna olan seçici tropizm dokunun ERİTRİTOL içeriğine bağlıdır. Fötal plasental endotel hücrelerinde vaskülit, koryonik villus yıkımı, trofoblast nekrozu ve ülseratif endometrit gelişir; fötus 1-3 gün uterus içinde tutulup otolize halde son trimesterde atılır (aborttan 3 hafta sonra genital saçılım genellikle durur). Aynı plasentada sağlam plasentomlarla nekrotik/hemorajik plasentomlar bir arada bulunabilir; interkotiledoner alan kalınlaşmış, opak ve kokusuz flokülan sarı-kahverengi eksudatlıdır. Fötusta süppüratif bronkopnömoni, serozit ve lenforetiküler hiperplazi izlenir. Boğalarda orşitis/seminal vesikulitis, atlarda ise bursa supraspinosa tutulumuyla cidago fistülü (fistulous withers) yapar.",
+      "ayirici_tani": "Leptospirosis (idrar/serum MAT testi ile ayrılır), Coxiella burnetii / Q Ateşi (interkotiledoner beyaz tebeşirimsi plaklar, modifiye Ziehl-Neelsen/qPCR), BVDV & IBR (antijen ELISA/PCR), Neospora caninum (zoonotik değildir, fötus beyni histopatolojisi), Campylobacter/Tritrichomonas (erken embriyonik ölüm ve repeat breeder). Küçük ruminantlarda ise B. melitensis (şiddetli plasentit ve ağır insan zoonozu) ve B. ovis (yalnızca koyun, koçlarda epididimit, zoonotik değildir) değerlendirilir.",
+      "tedavi_protokolu": "1) Eradikasyon Esası: İhbarı mecburi tehlikeli bir zoonozdur; tedavi genellikle etkili değildir ve eradikasyon (test et–kesim, karantina) öncelikli olduğu için enfekte inekler nadiren tedavi edilir (uzun etkili oksitetrasiklin + streptomisin saçılımı azaltabilse de pratikte tercih edilmez; değerli B. ovis'li koçlarda ise oksitetrasiklin 10 mg/kg + dihidrostreptomisin 25 mg/kg IM q12h 7 gün saçılımı durdurmuştur). 2) Aşılama Kuralları: Yalnızca 4-12 aylık DİŞİ BUZAĞILAR aşılanır (boğalarda orşitis yapar!). Strain 19 erginlerde yalancı pozitiflik ve septisemi riski taşırken, O-antijeni eksik mutant RB51 aşısının 3 temel avantajı vardır: (a) rutin serolojiyle yalancı pozitiflik vermez, (b) resmi izinle erginlerde düşük doz kullanılabilir, (c) aşı stresi ve abort riski daha düşüktür (yine de gebe düvelere yapılmaz!). Küçük ruminantlarda B. melitensis/B. ovis için endemik ülkelerde Rev-1 canlı mutant aşısı kullanılır.",
+      "kirmizi_hat": "HAYATİ VE ZOONOTİK KONTRENDİKASYON: 1) Aborte fötus, plasenta ve akıntılara koruyucu ekipmansız dokunmak (Bölüm 45 standardı: eldiven, koruyucu gözlük ve EN AZ N95 solunum maskesi zorunludur!). 2) Çiğ süt/pastörize edilmemiş süt ürünlerini tüketmek. 3) Boğalara veya gebe düvelere canlı Brucella aşısı (S19/RB51) uygulamak (boğada orşitis, gebe düvede abort ve obstetrik müdahale sırasında zoonotik maruziyet!). 4) Brucella-pozitif sığırları atlarla birlikte barındırmak (fistulous withers).",
+      "koruma_biyogüvenlik": "4-12 aylık dişi buzağılara RB51/S19 aşısı uygulanmalı, sürüye yeni hayvan alınmadan önce serolojik tarama yapılmalı, aborte materyaller tam biyogüvenlik önlemiyle (eldiven, gözlük, N95 maske) toplanıp imha edilmelidir."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Besleme ve Kontaminasyon Riski",
+        "keywords": [
+          "rasyon",
+          "yem",
+          "su",
+          "kontamine",
+          "mera"
+        ],
+        "content": "İlk abort merada gerçekleşmiş; diğer gebe inekler aborte membran ve akıntılarla kontamine ot/suyu ağızdan almış veya aerosol olarak solumuş."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Barınak ve Türler Arası Temas",
+        "keywords": [
+          "ahır",
+          "barınak",
+          "at",
+          "kısrak",
+          "cidago",
+          "boğa",
+          "doğumhane"
+        ],
+        "content": "Ayrı doğumhane yok; gebe inekler, damızlık boğa ve çiftlik kısrağı aynı padok/ahır ortamını paylaşıyor (çitlerle ayrılan sığırlar arası bulaşma nadirken aynı padokta abortlar gelişmiş)."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Sürü Geçmişi ve Abort Öyküsü",
+        "keywords": [
+          "anamnez",
+          "abort",
+          "yavru atma",
+          "5 ay",
+          "7-8 aylık",
+          "geç dönem",
+          "retensiyo",
+          "zar atamama",
+          "aşı",
+          "rb51",
+          "s19"
+        ],
+        "content": "Son 3 haftada gebeliğin 5. ayından sonra (7-8. aylarda) 4 inek peş peşe otolize fötus (1-3 gün in utero kalmış) atmış; sürüde retensiyo sekundinarum oranı %50'nin üzerine çıkmış. Sürü buzağılıkta aşılanmamış."
+      },
+      "ISTAH_DURUMU": {
+        "name": "İştah ve Sürü Verimi",
+        "keywords": [
+          "iştah",
+          "yem yeme",
+          "genel durum",
+          "süt",
+          "konsepsiyon",
+          "infertilite"
+        ],
+        "content": "İneklerin iştahı genel olarak normal; sürüde konsepsiyon oranında düşüş, tohumlama sayısında artış ve mastitis/topallık olguları gözlenmiş."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular",
+        "keywords": [
+          "vital",
+          "ateş",
+          "dalgalı ateş",
+          "nabız",
+          "solunum"
+        ],
+        "content": "Rektal Sıcaklık: 39.4 °C (Geçici dalgalı ateş / Ref: 38.0-39.2 °C) | Nabız: 76 atım/dk (Normal) | Solunum: 24 nefes/dk (Normal)."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Reprodüktif, Plasental ve Ekstra-Uterin Muayene",
+        "keywords": [
+          "muayene",
+          "plasenta",
+          "akıntı",
+          "vajinal",
+          "kotiledon",
+          "plasentom",
+          "eritritol",
+          "testis",
+          "orşitis",
+          "cidago",
+          "fistulous",
+          "göz",
+          "üveitis"
+        ],
+        "content": "Uterustan fibrinli sarı-kahverengi eksudat. Plasentada: Aynı plasentada sağlam plasentomlarla nekrotik/hemorajik plasentomlar bir arada; kotiledonlar nekrotik, interkotiledoner alan kalınlaşmış, opak ve kokusuz flokülan sarı-kahverengi eksudatlı. Damızlık boğada tek taraflı orşitis/seminal vesikulitis. Çiftlik kısrağında cidago fistülü (fistulous withers)."
+      },
+      "HEMOGRAM": {
+        "name": "Tam Hemogram (CBC)",
+        "keywords": [
+          "hemogram",
+          "cbc",
+          "rbc",
+          "hb",
+          "pcv",
+          "wbc",
+          "lökosit",
+          "nötrofil",
+          "lenfosit",
+          "monosit",
+          "plt",
+          "fibrinojen"
+        ],
+        "content": "RBC: 6.4 x10⁶/µL (Normal) | Hb: 10.6 g/dL | PCV: %32 (Normal) | WBC: 9.8 x10³/µL (Normal-üst sınır; retensiyo/endometritis varsa hafif yükselir) | Parçalı Nötrofil: 4.2 x10³/µL (%43) | Lenfosit: 4.7 x10³/µL (%48) | Monosit: 0.7 x10³/µL (%7 - Kronik hücre içi yanıt üst sınırı) | PLT: 390 x10³/µL | Fibrinojen: 580 mg/dL (Hafif artmış / Ref: 100-500 - Süppüratif plasentit ve retensiyo sekeli)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası ve Protein Profili",
+        "keywords": [
+          "biyokimya",
+          "karaciğer",
+          "böbrek",
+          "protein",
+          "albümin",
+          "globülin",
+          "ast",
+          "ggt",
+          "bun",
+          "kreatinin",
+          "glikoz",
+          "kalsiyum"
+        ],
+        "content": "Total Protein: 7.9 g/dL (Hafif artmış / Ref: 6.7-7.5) | Albümin: 3.1 g/dL | Globülin: 4.8 g/dL (Belirgin artmış / Ref: 3.0-4.2 - Antikor sentezi / hiperglobulinemi) | AST: 96 U/L | GGT: 24 U/L | BUN: 18 mg/dL | Kreatinin: 1.1 mg/dL | Glikoz: 56 mg/dL | Ca²⁺: 9.2 mg/dL | Na⁺: 140 mEq/L | K⁺: 4.4 mEq/L | Cl⁻: 102 mEq/L."
+      },
+      "KAN_GAZI": {
+        "name": "Venöz Kan Gazı",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "pco2",
+          "hco3",
+          "be",
+          "laktat"
+        ],
+        "content": "Venöz pH: 7.40 (Normal / Ref: 7.31-7.53) | Venöz pCO2: 40 mmHg | Venöz HCO3⁻: 24.0 mmol/L | BE: +0.2 mmol/L | L-Laktat: 1.2 mmol/L (Normal)."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "İdrar ve Süt Örneklemesi",
+        "keywords": [
+          "idrar",
+          "süt",
+          "saçılım",
+          "usg",
+          "ph",
+          "mrt"
+        ],
+        "content": "İdrar: Saman sarısı, berrak | USG: 1.028 | İdrar pH: 7.8 | Protein/Glikoz/Kan: Negatif. Süt Örnekleri: Milk Ring Test (MRT) Pozitif; supramammary lenf nodu/meme tutulumuna bağlı sütte aralıklı B. abortus saçılımı mevcut (genital saçılım ise aborttan ~3 hafta sonra durur)."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik Testler (PCR, Seroloji, Histopatoloji & Röntgen)",
+        "keywords": [
+          "özel test",
+          "seroloji",
+          "titre",
+          "1:50",
+          "aglütinasyon",
+          "fötus",
+          "abomasum",
+          "abomazum",
+          "kültür",
+          "pcr",
+          "röntgen",
+          "bronkopnömoni"
+        ],
+        "content": "Anne Serolojisi (Buffered Plate Agglutination): Tek yüksek titre >= 1:50 Pozitif (komplement fikzasyon ve ELISA ile doğrulandı). Fötal Histopatoloji: Süppüratif bronkopnömoni, serozit ve lenforetiküler hiperplazi; annede süppüratif plasentit/endometrit. Kısrak Cidago Röntgeni: Dorsal spinöz çıkıntılarda osteomiyelit."
+      }
+    }
+  },
+  "Vaka 7": {
+    "kod": "EK2_V3",
+    "sikayet": "Kurak yaz sonu taban merada otlayan 3 yaşındaki Simental ineğin sabah hiçbir ön belirti olmadan ölü bulunması; yanındaki başka bir ineğin 41.5 °C ateş, dispne ve konvülsiyonlarla birkaç saatte ölmesi; ölen hayvanların burun, ağız ve anüsünden pıhtılaşmayan koyu kan sızması ve hızlı kokuşma.",
+    "egitmen_bilgisi": {
+      "kesin_tani": "Antraks / Şarbon (Bacillus anthracis — Perakut Septisemi)",
+      "patofizyoloji": "Toprakta yıllarca canlı kalan B. anthracis sporlarının otlama sırasında alınmasıyla (veya salgınlarda sineklerle) bulaşır. Vejetatif kapsüllü basiller Protective Antigen (PA), Lethal Factor (LF -> Letal Toksin) ve Edema Factor (EF -> Ödem Toksini) salgılar. PA konak hücrede por açarak LF ve EF'yi sitoplazmaya sokar. EF hücre içi cAMP'yi artırıp LF sinyal proteinlerini keserek erken evrede nötrofil ve makrofaj yanıtını felç eder. Bakteri kanda kontrolsüzce çoğalır; endotel yıkımıyla yaygın ödem, tüketim koagülopatisi (DIC) ve hemorajik şok gelişip perakut ölüm şekillenir. Ölüm sonrası kan pıhtılaşmaz, doğal deliklerden kan sızar, rigor mortis eksiktir ve kadavra hızla çürür.",
+      "ayirici_tani": "Enterotoksemi (idrar glukozüri ++++ ve yumuşak böbrek vardır, kan pıhtılaşır), Yanıkara / Karabacak (kaslarda krepitan gazlı şişlikler vardır), Anaplasmosis (otopside dalak büyür ancak anemi/ikter belirgindir ve kan pıhtılaşır), Yıldırım Çarpması / Akut Kurşun-Siyanür Zehirlenmesi.",
+      "tedavi_protokolu": "İhbarı mecburi en yüksek riskli zoonozdur! Resmi makamlara derhal ihbar ve karantina zorunludur. Salgın sahasındaki sağlıklı hayvanlar canlı akapsüler Sterne suşu aşısı ile aşılanır. Risk altındaki sürü arkadaşlarına resmi gözetimde koruyucu antibiyotik verilebilir; ancak antibiyotik canlı aşıyı etkisizleştirdiği için aşılama antibiyotikten en az 7 gün sonra yapılmalıdır.",
+      "kirmizi_hat": "ÖLÜMCÜL KURAL — KESİN OTOPSİ YASAĞI: 1) Şarbon şüpheli kadavrayı otopsi amacıyla AÇMAK KESİNLİKLE YASAKTIR! Bakteri oksijenle temas ettiği anda sporlanır, mera onlarca yıl kontamine olur ve insanlarda ölümcül akciğer/deri şarbonuna yol açar! 2) Antibiyotik ile canlı Sterne aşısını aynı anda yapmak (aşıyı öldürür). 3) Kadavrayı yüzmek veya etini tüketmek.",
+      "koruma_biyogüvenlik": "Endemik bölgelerde yıllık Sterne aşısı aksatılmamalı; kadavralar açılmadan derin çukura kireçlenerek gömülmeli veya yakılmalı; kan emici sinekler ve leş yiyiciler uzak tutulmalıdır."
+    },
+    "categories": {
+      "RASYON_YEM": {
+        "name": "Mera ve Otlama Koşulları",
+        "keywords": [
+          "rasyon",
+          "yem",
+          "mera",
+          "toprak",
+          "kurak",
+          "dere",
+          "ot"
+        ],
+        "content": "Kurak yaz sonu toprağa çok yakın otlama yapılan dere yatağı taban merası."
+      },
+      "LOKASYON_BARINAK": {
+        "name": "Mera ve Vektör Durumu",
+        "keywords": [
+          "ahır",
+          "mera",
+          "sinek",
+          "leş",
+          "bulaş"
+        ],
+        "content": "Açık mera; yoğun kan emici sinek popülasyonu mevcut."
+      },
+      "GECMIS_HASTALIK": {
+        "name": "Sürü Geçmişi ve Ölüm Seyri",
+        "keywords": [
+          "anamnez",
+          "ani ölüm",
+          "perakut",
+          "aşı",
+          "sürü",
+          "konvülsiyon"
+        ],
+        "content": "İlk inek ön belirtisiz sabah ölü bulunmuş; ikinci inekte ateş ve dispne sonrası 3 saat içinde ölüm gelişmiş."
+      },
+      "ISTAH_DURUMU": {
+        "name": "Klinik Seyir",
+        "keywords": [
+          "iştah",
+          "durgunluk",
+          "solunum",
+          "dispne",
+          "sancı"
+        ],
+        "content": "Perakut seyir: İştahsızlık veya kronik belirti vermeye vakit kalmadan ani çöküş, şiddetli dispne ve terminal konvülsiyonlar."
+      },
+      "VITAL_BULGULAR": {
+        "name": "Klinik Vital Bulgular (Ölüm Öncesi İkinci Vaka)",
+        "keywords": [
+          "vital",
+          "ateş",
+          "sıcaklık",
+          "nabız",
+          "solunum",
+          "mukoza"
+        ],
+        "content": "Rektal Sıcaklık: 41.5 °C (Aşırı ateş / Ref: 38.0-39.2 °C) | Nabız: 120 atım/dk (Şok taşikardisi) | Solunum: 48 nefes/dk (Ağır dispne) | Mukozalar: Koyu konjesyonlu, siyanotik ve peteşili."
+      },
+      "FIZIKSEL_OSKULTASYON": {
+        "name": "Kadavra Dış Muayene Bulguları",
+        "keywords": [
+          "kadavra",
+          "burun",
+          "ağız",
+          "anüs",
+          "kan",
+          "pıhtılaşmayan",
+          "koyu kan",
+          "rigor mortis",
+          "ölüm sertliği",
+          "şişme",
+          "ödem"
+        ],
+        "content": "Burun, ağız ve anüsten pıhtılaşmayan, katran gibi koyu renkli kan sızıntısı. Ölüm sertliği (rigor mortis) eksik/oluşmamış; kadavra hızla gazla şişmiş ve kokuşmaya başlamış."
+      },
+      "HEMOGRAM": {
+        "name": "Kan Frotisi ve Hemogram (Ölüm Öncesi / Periferik Kan)",
+        "keywords": [
+          "hemogram",
+          "froti",
+          "kan",
+          "kapsül",
+          "gram",
+          "basil",
+          "wbc",
+          "plt",
+          "trombosit",
+          "pıhtılaşma",
+          "pcv"
+        ],
+        "content": "Periferik Kan Frotisi (İlk 24 Saat - Giemsa/Gram): Pıhtılaşma yok; kapsüllü, küt uçlu büyük Gram-pozitif basiller (Bacillus anthracis) kısa zincirler halinde izlendi. | PCV: %48 (Hemokonsantrasyon / Endotelyal kaçak) | WBC: 3.1 x10³/µL (Lökopeni - Toksin kaynaklı immün hücre felci/tüketimi) | PLT (Trombosit): 42 x10³/µL (Ağır trombositopeni / Tüketim koagülopatisi - DIC) | PT ve aPTT: Belirgin uzamış (Pıhtılaşma faktörlerinin tükenmesi)."
+      },
+      "BIYOKIMYA_PANELI": {
+        "name": "Serum Biyokimyası (Ölüm Öncesi Septik Şok Profili)",
+        "keywords": [
+          "biyokimya",
+          "ast",
+          "ck",
+          "bun",
+          "kreatinin",
+          "glikoz",
+          "protein"
+        ],
+        "content": "Not: Biyogüvenlik nedeniyle rutin kan alımı sınırlandırılır; ölüm öncesi şok örneklerinde: BUN: 44 mg/dL, Kreatinin: 2.5 mg/dL (Hipovolemik/septik prerenal azotemi) | AST: 220 U/L, LDH: 2.150 U/L (Yaygın endotel ve doku yıkımı) | Glikoz: 35 mg/dL (Septisemik tüketim hipoglisemisi) | Total Protein: 5.4 g/dL (Vasküler sıvı ve protein kaçağı)."
+      },
+      "KAN_GAZI": {
+        "name": "Kan Gazı ve Asit-Baz Durumu (Ölüm Öncesi)",
+        "keywords": [
+          "kan gazı",
+          "ph",
+          "asidoz",
+          "hipoksi",
+          "laktat",
+          "hco3",
+          "po2"
+        ],
+        "content": "Venöz pH: 7.08 (Ağır septik metabolik asidoz / Ref: 7.31-7.53) | Venöz pO2: 22 mmHg (Ağır hipoksi) | Venöz HCO3⁻: 11.2 mmol/L | BE: -18.5 mmol/L | L-Laktat: 10.4 mmol/L (Şok hipoperfüzyonu)."
+      },
+      "IDRAR_TAHLILI": {
+        "name": "İdrar ve Eksudat Bulguları",
+        "keywords": [
+          "idrar",
+          "hematüri"
+        ],
+        "content": "Ölüm öncesi bazı olgularda endotel hasarına bağlı hematüri görülebilir; kadavra kesinlikle açılmadığı için postmortem idrar örneklemesi yapılmaz."
+      },
+      "OZEL_TESTLER_GORUNTULEME": {
+        "name": "Özel Diagnostik ve Biyogüvenlik Kuralı",
+        "keywords": [
+          "özel test",
+          "otopsi",
+          "nekropsi",
+          "dalak",
+          "kültür",
+          "pcr",
+          "sterne",
+          "kulak"
+        ],
+        "content": "OTOPSİ KESİNLİKLE YAPILMADI (Sporulasyon yasağı!). Kulak venasından aseptik şartlarda alınan periferik kan örneği BSL-3 resmi referans laboratuvarına gönderildi. (Not: Kadavra açılsaydı dalak 'böğürtlen reçeli' kıvamında aşırı büyümüş ve kan pıhtılaşmamış bulunacaktı)."
+      }
+    }
+  }
+}
